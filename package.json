@@ -1,0 +1,33 @@
+{
+  "name": "rootifier",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npm run build:css && tsc && webpack --mode=production",
+    "build:css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "dev": "npm run build:css && webpack-dev-server --mode=development",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "webpack": "^5.0.0",
+    "webpack-cli": "^5.0.0",
+    "webpack-dev-server": "^4.0.0",
+    "ts-loader": "^9.0.0",
+    "html-webpack-plugin": "^5.0.0",
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "css-loader": "^7.0.0",
+    "style-loader": "^4.0.0",
+    "postcss-loader": "^8.0.0",
+    "mini-css-extract-plugin": "^2.0.0",
+    "monaco-editor": "^0.44.0",
+    "monaco-editor-webpack-plugin": "^7.0.0"
+  },
+  "dependencies": {
+    "monaco-editor": "^0.44.0",
+    "@fortawesome/fontawesome-free": "^6.5.0"
+  },
+  "license": "MIT"
+}
